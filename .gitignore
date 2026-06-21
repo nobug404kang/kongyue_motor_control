@@ -1,0 +1,47 @@
+# Build files
+build/
+devel/
+install/
+log/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Binary files
+*.o
+*.so
+*.a
+*.out
+*.bin
+*.elf
+*.exe
+
+# ROS runtime files
+.ros/
+*.bag
+*.db
+*.pcd
+*.ply
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Qt temporary files
+*.pro.user
+*.autosave
+moc_*
+ui_*
+qrc_*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
